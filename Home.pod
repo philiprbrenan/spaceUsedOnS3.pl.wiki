@@ -3,8 +3,8 @@
 =head3 Parameters
 
  Parameter   Description
- --buckets     Optional regular expression to choose the buckets to be summed
- --profile     Optional aws cli --profile keyword to choose the account to sum
+ --buckets   Optional regular expression to choose the buckets to be summed
+ --profile   Optional aws cli --profile keyword to choose the account to sum
 
 =head3 Examples
 
